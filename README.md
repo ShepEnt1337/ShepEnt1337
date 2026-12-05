@@ -1,6 +1,4 @@
-# Braxton Sheport
-
-**Solo builder at Sheport Enterprises.**
+# Hey, I'm a solo builder 👋
 
 I run a crew of 20+ Grok Bots. Each bot owns a domain — development, security, finance, design, product, game design, and outreach — and they share skills that get sharper with every project.
 
@@ -11,7 +9,7 @@ I build with Grok Build: scoped briefs, acceptance checks, review, then ship.
 - **Wildbound** — A procedurally generated browser game, built feature by feature with Grok Build.
 - **Boostara** — AI for tech sales teams.
 - **TellOnce** — One memory for the AI apps you use.
-- **AuroraShift** — AI automation for small businesses. Solo-built.
+- **AuroraShift** — AI automation for small businesses.
 - **Wellspring** — A faith-based homeschool hub my family uses daily.
 - **Forever Transmog** — A World of Warcraft addon.
 
