@@ -11,7 +11,6 @@ I build with Grok Build: scoped briefs, acceptance checks, review, then ship.
 - **TellOnce** — One memory for the AI apps you use.
 - **AuroraShift** — AI automation for small businesses.
 - **Wellspring** — A faith-based homeschool hub my family uses daily.
-- **Forever Transmog** — A World of Warcraft addon.
 
 ## Stack
 
